@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Off &amp; Relax Asia</title>
+<meta name="description" content="Off &amp; Relax official site for Singapore and Malaysia. Hot spring water from Japan for your hair and scalp.">
+
+<link rel="canonical" href="https://www.offandrelax.asia/">
+<link rel="alternate" hreflang="en-sg" href="https://offandrelax.sg/">
+<link rel="alternate" hreflang="en-my" href="https://offandrelax.my/">
+<link rel="alternate" hreflang="x-default" href="https://www.offandrelax.asia/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Off &amp; Relax">
+<meta property="og:title" content="Off &amp; Relax Asia">
+<meta property="og:description" content="Official stores for Singapore and Malaysia. Hot spring water from Japan for your hair and scalp.">
+<meta property="og:url" content="https://www.offandrelax.asia/">
+<meta property="og:image" content="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_2_series.jpg?width=1200">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="609">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap">
+
+<style>
+/* ──────────────────────────────────────────────────────────────
+   设计语言照 offandrelax.jp 量取：
+     正文      14px / letter-spacing .15em / #4c4948
+     区块标题   26px / .16em / weight 400（刻意很小）
+     容器      max 1400px · 宽 90%；文字区 w1000 / w800
+     分隔      1px #cacacc 发丝线
+     按钮      文字 + 一根会变长的细箭头线
+     系列色    取自日本站 CSS，与四支瓶身一一对应
+   单一浅色主题，与品牌一致（日本站无深色模式）。
+   ────────────────────────────────────────────────────────────── */
+:root{
+  --w:#ffffff;
+  --ink:#4c4948;
+  --ink-mid:#8a8785;
+  --rule:#cacacc;
+  --gray:#f8f9fa;
+  --stone:#ebe8e5;
+  --en:'Montserrat',-apple-system,'Helvetica Neue',Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{font-size:62.5%}
+body{
+  margin:0;background:var(--w);color:var(--ink);
+  font-family:var(--en);
+  font-size:1.4rem;font-weight:400;line-height:2;letter-spacing:.08em;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+
+.wrap{max-width:1400px;width:90%;margin:0 auto}
+.w1000{max-width:1000px;width:90%;margin:0 auto}
+.w800{max-width:800px;width:90%;margin:0 auto}
+section{padding-block:clamp(40px,4.4vw,64px)}
+
+/* 区块标题：小、宽字距、居中，上面一根短线 —— 日本站的做法 */
+.h2ttl{
+  font-size:2.6rem;font-weight:400;letter-spacing:.16em;
+  text-transform:uppercase;margin:0;text-align:center;line-height:1.4;
+}
+.h2sub{
+  font-size:1.2rem;font-weight:400;letter-spacing:.2em;color:var(--ink-mid);
+  text-align:center;margin:.6rem 0 0;
+}
+.ttlwrap{display:grid;gap:0;justify-items:center;margin-bottom:clamp(26px,3.2vw,42px)}
+.ttlwrap::before{content:"";width:1px;height:32px;background:var(--rule);margin-bottom:20px}
+
+.lead{font-size:1.4rem;line-height:2.4;letter-spacing:.1em;margin:0}
+.center{text-align:center}
+
+/* 实心按钮。日本站通篇只有细线箭头，但它是品牌站；这一页的本职是把人送进
+   两个店，入口必须一眼是按钮。所以只有这一个元素破例做成实心，直角无圆角，
+   和全站的发丝线仍是一路。hover 反白，在照片上和在石色底上都读得清。*/
+.sbtn{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-width:252px;padding:21px 34px;
+  background:var(--ink);color:var(--w);border:1px solid var(--ink);
+  font-size:1.45rem;letter-spacing:.2em;text-transform:uppercase;line-height:1;
+  transition:background .3s,color .3s;
+}
+.sbtn:hover,.sbtn:focus-visible{background:var(--w);color:var(--ink);outline:none}
+.sbtn:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.sbtn i{font-style:normal;font-size:1.1rem;letter-spacing:.16em;opacity:.62}
+.sbtn .arrow{display:block;width:28px;height:1px;background:currentColor;transition:width .35s ease}
+.sbtn:hover .arrow,.sbtn:focus-visible .arrow{width:42px}
+
+/* ── 页眉 ───────────────────────────────────────────── */
+header.site{
+  position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);
+}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo svg{width:26px;height:auto;fill:var(--ink)}
+.logo span{font-size:1.1rem;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+.navstores{display:flex;gap:18px;font-size:1.05rem;letter-spacing:.18em;text-transform:uppercase}
+.navstores a{color:var(--ink-mid);padding-bottom:2px;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.navstores a:hover,.navstores a:focus-visible{color:var(--ink);border-color:var(--ink);outline:none}
+
+/* ── 主视觉 ─────────────────────────────────────────── */
+.mv{position:relative;background:var(--stone);display:grid}
+/* 图和文字放进同一个格子里叠着，谁高谁决定高度。首屏多了两个按钮之后，
+   窄屏上文字块比原来那个写死的高度还高 —— 写死就会被裁掉。*/
+.mv > img,.mv > .mv-copy{grid-area:1/1;min-width:0}
+/* 原图 1470×499（约 2.95:1）。下限贴近原比例，避免把水面裁成一条 */
+.mv img{width:100%;height:100%;min-height:clamp(340px,34vw,500px);object-fit:cover;object-position:center 58%}
+.mv-copy{
+  position:relative;display:grid;place-content:center;justify-items:center;
+  gap:20px;text-align:center;padding:clamp(44px,6vw,70px) 24px;
+}
+.mv-label{font-size:1.05rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);margin:10px 0 -6px}
+.mv-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+@media(max-width:560px){
+  .mv-cta{display:grid;grid-template-columns:1fr;width:100%;max-width:330px}
+  .sbtn{width:100%}
+}
+.mv-copy::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 66% 68% at 50% 50%, rgba(255,255,255,.86), rgba(255,255,255,.45) 55%, rgba(255,255,255,0) 78%);
+}
+.mv-copy > *{position:relative}
+.mv svg.mark{width:46px;height:auto;fill:var(--ink)}
+.mv-ttl{font-size:clamp(1.6rem,3.2vw,2.4rem);font-weight:300;letter-spacing:.14em;line-height:1.7;margin:0}
+.mv-jp{font-size:1.15rem;letter-spacing:.24em;color:var(--ink);margin:0}
+
+/* ── CONCEPT ───────────────────────────────────────── */
+.concept{background:var(--gray)}
+.concept .inner{display:grid;gap:clamp(32px,5vw,64px);align-items:center}
+@media(min-width:900px){.concept .inner{grid-template-columns:1fr 1fr}}
+.concept p + p{margin-top:1.6rem}
+
+/* ── LINE UP ───────────────────────────────────────── */
+/* 日本站的 LINE UP 不是白底瓶子网格，是三张整幅横幅，系列名压在左下角。
+   量到的：标题 max(35px, 50/1500*100vw) Montserrat 白字 0.15em；箭头 90px，
+   hover 伸到 120px；比例 2.0=1380/700、basic=1380/500、advanced=1380/470；
+   600px 以下换各自的 sp 图并让标题折行、箭头落到下面。
+   顺序也照日本站：2.0 在最前，带 NEW。*/
+.bnrs{display:grid;gap:clamp(26px,3.4vw,46px)}
+/* 横幅和它底下那句话是一组，中间不留区块级的空 */
+.serie{display:grid;gap:0}
+.bnr-note{margin:14px 0 0;font-size:1.3rem;line-height:2;letter-spacing:.09em;max-width:88ch;color:var(--ink);text-wrap:pretty}
+.bnr{position:relative;overflow:hidden;color:#fff;background:#d9d6d2;margin:0}
+.bnr img{display:block;width:100%;height:auto}
+/* 日本站是纯白字直接压在浅粉水面上，实际几乎读不清。这里只在左下角压一层暗角，
+   照片本身不变暗，字能读。hover 时加深，替代日本站那层 15% 全幅黑。*/
+.bnr::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(0,0,0,.46),rgba(0,0,0,.14) 24%,rgba(0,0,0,0) 46%);
+}
+.bnr-copy{
+  position:absolute;z-index:2;
+  left:clamp(14px,3vw,40px);bottom:clamp(14px,3vw,40px);
+  max-width:calc(100% - clamp(28px,6vw,80px));
+}
+.bnr-ttl b{
+  display:block;font-weight:300;font-size:clamp(2.6rem,3.3vw,5rem);line-height:1;
+  letter-spacing:.15em;white-space:nowrap;
+}
+.bnr-sub{display:block;margin:.7em 0 0;font-size:clamp(1rem,1.1vw,1.3rem);letter-spacing:.14em;line-height:1.6;text-wrap:balance}
+.bnr-new{
+  position:absolute;z-index:2;
+  top:clamp(14px,2.4vw,30px);left:clamp(14px,3vw,40px);
+  font-size:1rem;letter-spacing:.26em;padding:6px 13px;
+  background:var(--w);color:var(--ink);
+}
+/* 窄屏：照日本站让系列名折成窄块，箭头落到下面 */
+@media(max-width:600px){
+  .bnr-ttl b{white-space:normal;width:min-content;font-size:2.4rem;line-height:1.25}
+  .bnr-sub{letter-spacing:.1em}
+  .bnr::after{background:linear-gradient(to top,rgba(0,0,0,.58),rgba(0,0,0,.26) 44%,rgba(0,0,0,0) 76%)}
+  .spring{gap:6px 14px}
+}
+
+.others{display:grid;gap:clamp(16px,2.2vw,24px);grid-template-columns:1fr;margin-top:clamp(20px,2.4vw,30px)}
+@media(min-width:680px){.others{grid-template-columns:1fr 1fr}}
+.other{display:grid;gap:12px;align-content:center;background:var(--gray);padding:clamp(18px,2.4vw,28px)}
+.other img{height:clamp(140px,16vw,180px);width:auto;object-fit:contain;margin:0 auto}
+@media(min-width:520px){
+  .other{grid-template-columns:clamp(104px,12vw,140px) 1fr;column-gap:clamp(16px,2.2vw,28px);row-gap:10px}
+  .other img{grid-area:1/1/3/2;align-self:center;width:100%;height:clamp(126px,14vw,160px);margin:0}
+  .other b{align-self:end}
+  .other p{align-self:start}
+}
+.other b{font-weight:400;font-size:1.3rem;letter-spacing:.18em;text-transform:uppercase}
+.other p{margin:0;font-size:1.3rem;line-height:2.1;color:var(--ink)}
+
+/* ── TECHNOLOGY ────────────────────────────────────── */
+.tech .inner{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
+@media(min-width:880px){.tech .inner{grid-template-columns:1fr 1fr}}
+.tech img{max-height:320px;width:100%;object-fit:contain}
+.springs{border-top:1px solid var(--rule)}
+.spring{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding-block:16px;border-bottom:1px solid var(--rule)}
+.spring em{font-style:normal;font-size:1.05rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mid);min-width:78px}
+.spring b{font-weight:400;font-size:1.5rem;letter-spacing:.14em}
+.spring i{font-style:normal;font-size:1.15rem;letter-spacing:.1em;color:var(--ink-mid)}
+
+/* ── ONLINE STORE ──────────────────────────────────── */
+.store{background:var(--stone)}
+.cards{display:grid;gap:clamp(16px,2.5vw,28px)}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.card{
+  background:var(--w);padding:clamp(28px,4vw,44px);
+  display:grid;gap:16px;align-content:start;
+  transition:transform .35s ease,box-shadow .35s ease;
+}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 14px 34px rgba(76,73,72,.1);outline:none}
+.card:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.card-top b{font-weight:400;font-size:2rem;letter-spacing:.14em}
+.card-top i{font-style:normal;font-size:1.1rem;letter-spacing:.22em;color:var(--ink-mid)}
+.card p{margin:0;font-size:1.25rem;line-height:2.1;color:var(--ink);min-width:0}
+.card .sbtn{width:100%;margin-top:6px}
+
+/* ── 页脚 ───────────────────────────────────────────── */
+footer.site{border-top:1px solid var(--rule);padding-block:44px 56px}
+footer.site .wrap{display:grid;gap:22px;justify-items:center;text-align:center}
+.foot-contacts{display:flex;flex-wrap:wrap;gap:12px 16px;justify-content:center}
+/* 两个号做成带边框的方块，整块可点。图标用 WhatsApp 自己的字形和品牌绿 ——
+   这是全页唯一一处彩色，正因为它要在一片灰字里被一眼认出来。*/
+.wa{
+  display:inline-flex;align-items:center;gap:11px;
+  border:1px solid var(--rule);padding:13px 20px;
+  font-size:1.3rem;letter-spacing:.12em;line-height:1;
+  transition:border-color .3s,background .3s;
+}
+.wa:hover,.wa:focus-visible{border-color:var(--ink);background:var(--gray);outline:none}
+.wa:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.waicon{width:19px;height:19px;flex:none;fill:#25d366}
+.wa em{font-style:normal;color:var(--ink-mid);letter-spacing:.2em;text-transform:uppercase;font-size:1.05rem;margin-right:9px}
+.foot-note a{border-bottom:1px solid var(--rule);padding-bottom:2px;transition:border-color .3s}
+.foot-note a:hover,.foot-note a:focus-visible{border-color:var(--ink);color:var(--ink);outline:none}
+/* 「谁是正规经销商」是这个页面存在的理由之一（.asia 过去是个在卖货的店，
+   现在要把人送进两个官方店），所以它用正文墨色，不和免责小字混在一起。*/
+.foot-official{font-size:1.25rem;line-height:1.9;letter-spacing:.12em;margin:0;max-width:60ch}
+.foot-note{font-size:1.1rem;line-height:2.2;color:var(--ink-mid);letter-spacing:.08em;margin:0;max-width:74ch}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 68 47.07" role="img" aria-label="Off &amp; Relax"><path d="M29.94,44.13h4.33v2.5H15.78v-2.5H20V41.22h9.91ZM58,24.45c0-5.38-1.44-10.5-4.51-13h0A6.91,6.91,0,0,0,49,9.92H31.92V7.66h9.9C41.31,4.88,40,2.51,36.56,2.51H29.94v17.8h6.62c4,0,5.45-3.73,5.54-8.4H49A5.21,5.21,0,0,1,53.14,14c-1.45,5.22-7.36,7.81-13.39,7.92C46.5,22.7,51.46,29.32,51.47,35c0,1.71-.21,3-.21,4.36a4,4,0,0,0,4,4,3.26,3.26,0,0,0,2.63-1v1.84A10.55,10.55,0,0,1,45,45.38c-3.78-2.3-5.11-6.77-5.11-13.16,0-7.9-3.56-9.4-5.67-9.4H29.94V37.1h8.22c.1.71.24,1.42.41,2.13H18.45C5.71,39.23,0,30.75,0,23.56c0-9.89,8.52-15.9,18.19-15.9H20V2.51H15.78V0h24.4c5.78,0,11,2.87,12.73,7.87C61.23,9,68,14.75,68,23.56,68,30,63.4,37.5,53.26,39c0-.42.18-2.62.2-3.37C56.46,33.3,58,28.73,58,24.45ZM20,9.92H19c-6.15,0-9,7-9,14.53,0,6,3,12.65,9,12.65H20Z"/></svg>
+      <span>Off &amp; Relax</span>
+    </a>
+    <nav class="navstores">
+      <a href="https://offandrelax.sg/" target="_top">Singapore</a>
+      <a href="https://offandrelax.my/" target="_top">Malaysia</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top" class="mv">
+  <img src="https://static.wixstatic.com/media/095cb5_697629ab845949d5be4c0f36b4cbb536~mv2.png"
+       alt="Japanese hot spring water" width="1470" height="499" fetchpriority="high">
+  <div class="mv-copy">
+    <svg class="mark" viewBox="0 0 68 47.07" role="img" aria-label="Off &amp; Relax"><path d="M29.94,44.13h4.33v2.5H15.78v-2.5H20V41.22h9.91ZM58,24.45c0-5.38-1.44-10.5-4.51-13h0A6.91,6.91,0,0,0,49,9.92H31.92V7.66h9.9C41.31,4.88,40,2.51,36.56,2.51H29.94v17.8h6.62c4,0,5.45-3.73,5.54-8.4H49A5.21,5.21,0,0,1,53.14,14c-1.45,5.22-7.36,7.81-13.39,7.92C46.5,22.7,51.46,29.32,51.47,35c0,1.71-.21,3-.21,4.36a4,4,0,0,0,4,4,3.26,3.26,0,0,0,2.63-1v1.84A10.55,10.55,0,0,1,45,45.38c-3.78-2.3-5.11-6.77-5.11-13.16,0-7.9-3.56-9.4-5.67-9.4H29.94V37.1h8.22c.1.71.24,1.42.41,2.13H18.45C5.71,39.23,0,30.75,0,23.56c0-9.89,8.52-15.9,18.19-15.9H20V2.51H15.78V0h24.4c5.78,0,11,2.87,12.73,7.87C61.23,9,68,14.75,68,23.56,68,30,63.4,37.5,53.26,39c0-.42.18-2.62.2-3.37C56.46,33.3,58,28.73,58,24.45ZM20,9.92H19c-6.15,0-9,7-9,14.53,0,6,3,12.65,9,12.65H20Z"/></svg>
+    <p class="mv-ttl">Gifts from spring water<br>for your hair and scalp.</p>
+    <p class="mv-jp">Hot Spring Water from Japan</p>
+    <p class="mv-label">Official online stores</p>
+    <div class="mv-cta">
+      <a class="sbtn" href="https://offandrelax.sg/" target="_top">Singapore <i>SGD</i><span class="arrow" aria-hidden="true"></span></a>
+      <a class="sbtn" href="https://offandrelax.my/" target="_top">Malaysia <i>MYR</i><span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </div>
+</div>
+
+<section class="concept">
+  <div class="wrap">
+    <div class="ttlwrap">
+      <h2 class="h2ttl">Concept</h2>
+      <p class="h2sub">Off &amp; Relax</p>
+    </div>
+    <div class="inner">
+      <div>
+        <p class="lead">
+          Every Off &amp; Relax formula begins with onsen-sui — water drawn from Japanese hot
+          springs. Not an additive measured in fractions, but the liquid the formula is built from.
+        </p>
+        <p class="lead">
+          Around it: amino-acid cleansers instead of sulfates, and fermented botanical extracts
+          such as rice lees and sake lees. Made in Japan, for the daily wash that is also a
+          moment off.
+        </p>
+      </div>
+      <img src="https://static.wixstatic.com/media/095cb5_8ec0e85125cc4863b062ffaca495657f~mv2.png"
+           alt="Off &amp; Relax Spa Shampoo bottles" width="1470" height="832" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="lineup">
+  <div class="wrap">
+    <div class="ttlwrap">
+      <h2 class="h2ttl">Line Up</h2>
+      <p class="h2sub">Shampoo &amp; Treatment</p>
+    </div>
+    <div class="bnrs">
+      <div class="serie">
+        <figure class="bnr">
+          <picture>
+            <source media="(max-width:600px)"
+                    srcset="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_2_series_sp.jpg?width=760"
+                    width="320" height="300">
+            <img src="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_2_series.jpg?width=1600"
+                 width="1380" height="700" loading="lazy"
+                 alt="Off &amp; Relax 2.0 SERIES">
+          </picture>
+          <span class="bnr-new">NEW</span>
+          <span class="bnr-copy">
+            <span class="bnr-ttl"><b>2.0 SERIES</b></span>
+            <span class="bnr-sub">Glossy Moisture &nbsp;|&nbsp; Fluffy Refresh</span>
+          </span>
+        </figure>
+        <p class="bnr-note">The newer formulation. Glossy Moisture for shine without weight; Fluffy Refresh for flat, fine hair. Both are also sold as a refill pouch and a 10mL trial sachet.</p>
+      </div>
+      <div class="serie">
+        <figure class="bnr">
+          <picture>
+            <source media="(max-width:600px)"
+                    srcset="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_basic_series_sp.jpg?width=760"
+                    width="320" height="250">
+            <img src="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_basic_series.jpg?width=1600"
+                 width="1380" height="500" loading="lazy"
+                 alt="Off &amp; Relax BASIC SERIES">
+          </picture>
+          <span class="bnr-copy">
+            <span class="bnr-ttl"><b>BASIC SERIES</b></span>
+            <span class="bnr-sub">Moisture &nbsp;|&nbsp; Refresh &nbsp;|&nbsp; Deep Cleanse &nbsp;|&nbsp; Silky Night Repair</span>
+          </span>
+        </figure>
+        <p class="bnr-note">The everyday range. Moisture for dry, frizz-prone hair; Refresh for normal to oily scalps; Deep Cleanse for build-up and oiliness; Silky Night Repair for heat and colour damage.</p>
+      </div>
+      <div class="serie">
+        <figure class="bnr">
+          <picture>
+            <source media="(max-width:600px)"
+                    srcset="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_advanced_series_sp.jpg?width=760"
+                    width="320" height="250">
+            <img src="https://cdn.shopify.com/s/files/1/0827/3549/7444/files/or_lineup_advanced_series.jpg?width=1600"
+                 width="1380" height="470" loading="lazy"
+                 alt="Off &amp; Relax ADVANCED SERIES">
+          </picture>
+          <span class="bnr-copy">
+            <span class="bnr-ttl"><b>ADVANCED SERIES</b></span>
+            <span class="bnr-sub">Anti-Dandruff &nbsp;|&nbsp; Revitalising &nbsp;&middot;&nbsp; Overseas exclusive</span>
+          </span>
+        </figure>
+        <p class="bnr-note">Targeted scalp care. Anti-Dandruff comes as Hydrating for dry scalps and Clarifying for oily; Revitalising as Fortify for dry and Densify for oily, for thinning hair.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="other-items">
+  <div class="wrap">
+    <div class="ttlwrap">
+      <h2 class="h2ttl">Other Items</h2>
+    </div>
+    <div class="others">
+      <div class="other">
+        <img src="https://static.wixstatic.com/media/095cb5_8f978be6c1e2434187837531c6fee18b~mv2.png"
+             alt="Spa hair mask, premium hair mask and hair oil" width="860" height="860" loading="lazy">
+        <b>Special Care</b>
+        <p>Spa Hair Mask, Premium Hair Milk and hair oil — the step added when cleansing and conditioning are not enough.</p>
+      </div>
+      <div class="other">
+        <img src="https://static.wixstatic.com/media/095cb5_faf6e49e42ec4efc9fa2b96de5824e68~mv2.png"
+             alt="Medicated Hair Tonic" width="860" height="860" loading="lazy">
+        <b>Medicated Hair Tonic</b>
+        <p>Scalp tonic for thinning hair and after-wash care, applied directly with the bottle's own applicator.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tech concept">
+  <div class="wrap">
+    <div class="ttlwrap">
+      <h2 class="h2ttl">Technology</h2>
+      <p class="h2sub">Onsen-sui</p>
+    </div>
+    <div class="inner">
+      <div>
+        <p class="lead" style="margin-bottom:28px">
+          Hot-spring water carries dissolved minerals that purified water does not.
+          Off &amp; Relax draws from three named sources in Japan.
+        </p>
+        <div class="springs">
+          <div class="spring"><em>Shimane</em><b>Izumo Yumura</b><i>出雲湯村温泉水</i></div>
+          <div class="spring"><em>Okayama</em><b>Yubara</b><i>湯原温泉水</i></div>
+          <div class="spring"><em>Toyama</em><b>Alps Purified Water</b><i>アルプス精水</i></div>
+        </div>
+      </div>
+      <img src="https://static.wixstatic.com/media/095cb5_7af51e93ccd74a4582bf6da29288db30~mv2.png"
+           alt="Map of Japan marking the three water sources" width="1990" height="1024" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="store" id="store">
+  <div class="wrap">
+    <div class="ttlwrap">
+      <h2 class="h2ttl">Online Store</h2>
+      <p class="h2sub">Singapore &amp; Malaysia</p>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://offandrelax.sg/" target="_top">
+        <span class="card-top"><b>Singapore</b><i>SGD</i></span>
+        <p>Ships within Singapore. Delivery S$3.90, free over S$50. Card and PayNow. Prices include GST.</p>
+        <span class="sbtn">offandrelax.sg <span class="arrow" aria-hidden="true"></span></span>
+      </a>
+      <a class="card" href="https://offandrelax.my/" target="_top">
+        <span class="card-top"><b>Malaysia</b><i>MYR</i></span>
+        <p>Ships nationwide. Peninsular RM5.99, free over RM120. Sabah, Sarawak and Labuan RM9.99.</p>
+        <span class="sbtn">offandrelax.my <span class="arrow" aria-hidden="true"></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-contacts">
+      <a class="wa" href="https://wa.me/6589088795" target="_top">
+        <svg class="waicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span><em>Singapore</em>+65 8908 8795</span>
+      </a>
+      <a class="wa" href="https://wa.me/601114251565" target="_top">
+        <svg class="waicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span><em>Malaysia</em>+60 11 1425 1565</span>
+      </a>
+    </div>
+    <p class="foot-official">
+      SLEX is the authorised Off &amp; Relax distributor for Singapore and Malaysia.
+    </p>
+    <p class="foot-note">
+      Singapore &mdash; SLEX Integrated Trade Pte Ltd (201618934G).
+      Malaysia &mdash; SLEX (Malaysia) Sdn Bhd (202301004290 / 1498209-M).
+      Every product is sourced through the brand's official supply chain and made in Japan.
+      Retailers and distributors elsewhere in Asia
+      who would like to carry Off &amp; Relax are welcome to write to
+      <a href="mailto:contact@slextrade.com" target="_top">contact@slextrade.com</a>.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
